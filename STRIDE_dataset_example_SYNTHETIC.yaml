@@ -1,0 +1,355 @@
+format: STRIDE dataset description
+format_version: '1.1'
+dataset:
+  name: Illustrative synthetic retinal fundus cohort (NOT REAL DATA)
+  description: Fictitious documentation example for the STRIDE metadata format; no clinical dataset or ethics
+    approval is represented.
+  synthetic_example: true
+sections:
+  clinical_attributes:
+    pathology_occurrence:
+      status: provided
+      value:
+        healthy: 400
+        suspected_diseased: 150
+        diseased: 450
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    disease_entity:
+      status: provided
+      value:
+        taxonomy: illustrative local taxonomy
+        categories:
+        - no evident disease
+        - diabetic retinopathy
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    disease_level:
+      status: provided
+      value:
+        scale: ICDR
+        grades:
+        - no DR
+        - mild NPDR
+        - moderate NPDR
+        - severe NPDR
+        - PDR
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    level_scale:
+      status: provided
+      value: ICDR
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    image_gradeability:
+      status: provided
+      value:
+        gradable: 920
+        ungradable: 80
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    lateralization:
+      status: provided
+      value:
+        OD: 500
+        OS: 500
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    prior_ocular_treatment_intervention:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    visit_session_identifier_available_visit_id_time_indexing:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    lens_status:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    refraction_available:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    visual_acuity_available_va:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    hemorrhages:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    exudates:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    biomarkers_scope_clarification:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    cotton_wool_spots:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    neovascularization_nvd_nve:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    preretinal_vitreous_hemorrhage:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    comorbidities:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    ocular_comorbidities:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    axial_length:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+  patient_demographics:
+    anonymized_identifier:
+      status: provided
+      value:
+        example_format: SYN001
+        pseudonymized: true
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    age:
+      status: provided
+      value:
+        unit: years
+        range:
+        - 18
+        - 80
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    sex:
+      status: provided
+      value:
+        female: 510
+        male: 490
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    race_ethnicity:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    country_region_of_recruitment:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+  image_technical_details:
+    size:
+      status: provided
+      value:
+        width_px: 2048
+        height_px: 1536
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    format:
+      status: provided
+      value: .jpg
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    color_model:
+      status: provided
+      value: RGB
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    preprocessing_history:
+      status: provided
+      value:
+        steps:
+        - no preprocessing before publication
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    artifacts:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    lighting_balance_degree:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    quality:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    primary_cause_of_ungradability_if_ungradable:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    optic_disc_visibility_and_clarity:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    macula_visibility_and_clarity:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    optic_disc_margins_visibility_and_clarity:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    cup_to_disc_ratio_visibility_and_clarity:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    peripapillary_nerve_fibers_visibility_and_clarity:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    compression_algorithm:
+      status: provided
+      value: JPEG
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    lossy_vs_lossless_indicator:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+  image_acquisition:
+    mydriasis:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    centering_standard:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    field_of_view:
+      status: provided
+      value:
+        angle_degrees: 45
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    number_of_fields_per_eye_field_set:
+      status: provided
+      value:
+        fields_per_eye: 1
+        view: macula-centred
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    camera_model:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    camera_type:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    fundus_mode_filter_used_camera_setting:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+  annotation:
+    annotation_type:
+      status: provided
+      value: Image-level ordinal disease grading
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    segmentation_target_s_if_segmentation_is_provided:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    label_scale_type_if_labels_are_provided:
+      status: provided
+      value:
+        type: ordinal
+        scale: ICDR
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    reference_standard_source:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    clinical_label_imbalance:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    consensus_method:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    number_of_experts_describing_photos:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    experience_of_experts_describing_photos:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    agreement:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    grading_protocol_document_rules:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    label_intent_diagnostic_referable_screening:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    annotation_method:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+  dataset_level_descriptors:
+    total_dataset_size:
+      status: provided
+      value:
+        image_count: 1000
+        storage_size_gb: 2.4
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    dataset_version_release_date:
+      status: provided
+      value:
+        version: synthetic-v1
+        release_date: '2026-01-01'
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    recommended_use_known_limitations_failure_modes:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    data_provenance:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    class_distribution_per_category:
+      status: provided
+      value:
+        healthy: 400
+        suspected_diseased: 150
+        diseased: 450
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    split_unit:
+      status: provided
+      value: patient
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    dataset_collection_period:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    geographic_origin:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    relationships_to_other_datasets:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+  governance:
+    license:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    ethics_approval_reference:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    access_method:
+      status: unknown
+      value: null
+      notes: Not specified in this synthetic illustration; this is not a real dataset.
+    access_conditions:
+      status: provided
+      value:
+        access: controlled
+        usage_constraints:
+        - no re-identification attempts
+      notes: Fictitious value solely to demonstrate the reporting syntax.
+    de_identification_method:
+      status: provided
+      value:
+        exif_removed: true
+        burned_in_labels_checked: true
+        subject_ids: fictitious identifiers only
+      notes: Fictitious value solely to demonstrate the reporting syntax.

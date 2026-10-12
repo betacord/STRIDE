@@ -1,0 +1,390 @@
+{
+  "format": "STRIDE dataset description",
+  "format_version": "1.1",
+  "dataset": {
+    "name": null,
+    "description": null,
+    "synthetic_example": false
+  },
+  "sections": {
+    "clinical_attributes": {
+      "pathology_occurrence": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "disease_entity": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "disease_level": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "level_scale": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "image_gradeability": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "lateralization": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "prior_ocular_treatment_intervention": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "visit_session_identifier_available_visit_id_time_indexing": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "lens_status": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "refraction_available": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "visual_acuity_available_va": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "hemorrhages": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "exudates": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "biomarkers_scope_clarification": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "cotton_wool_spots": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "neovascularization_nvd_nve": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "preretinal_vitreous_hemorrhage": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "comorbidities": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "ocular_comorbidities": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "axial_length": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      }
+    },
+    "patient_demographics": {
+      "anonymized_identifier": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "age": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "sex": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "race_ethnicity": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "country_region_of_recruitment": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      }
+    },
+    "image_technical_details": {
+      "size": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "format": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "color_model": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "preprocessing_history": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "artifacts": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "lighting_balance_degree": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "quality": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "primary_cause_of_ungradability_if_ungradable": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "optic_disc_visibility_and_clarity": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "macula_visibility_and_clarity": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "optic_disc_margins_visibility_and_clarity": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "cup_to_disc_ratio_visibility_and_clarity": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "peripapillary_nerve_fibers_visibility_and_clarity": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "compression_algorithm": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "lossy_vs_lossless_indicator": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      }
+    },
+    "image_acquisition": {
+      "mydriasis": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "centering_standard": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "field_of_view": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "number_of_fields_per_eye_field_set": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "camera_model": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "camera_type": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "fundus_mode_filter_used_camera_setting": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      }
+    },
+    "annotation": {
+      "annotation_type": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "segmentation_target_s_if_segmentation_is_provided": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "label_scale_type_if_labels_are_provided": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "reference_standard_source": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "clinical_label_imbalance": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "consensus_method": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "number_of_experts_describing_photos": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "experience_of_experts_describing_photos": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "agreement": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "grading_protocol_document_rules": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "label_intent_diagnostic_referable_screening": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "annotation_method": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      }
+    },
+    "dataset_level_descriptors": {
+      "total_dataset_size": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "dataset_version_release_date": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "recommended_use_known_limitations_failure_modes": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "data_provenance": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "class_distribution_per_category": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "split_unit": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "dataset_collection_period": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "geographic_origin": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "relationships_to_other_datasets": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      }
+    },
+    "governance": {
+      "license": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "ethics_approval_reference": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "access_method": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "access_conditions": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      },
+      "de_identification_method": {
+        "status": "to_be_completed",
+        "value": null,
+        "notes": null
+      }
+    }
+  }
+}

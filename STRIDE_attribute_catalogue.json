@@ -1,0 +1,996 @@
+{
+  "standard": {
+    "acronym": "STRIDE",
+    "name": "A Standard for Transparent Retinal Image Dataset Evaluation in Artificial Intelligence",
+    "scope": "Colour fundus photography dataset documentation",
+    "representation_version": "1.1",
+    "source": "STRIDE_attributes_source.csv",
+    "attribute_count": 73,
+    "section_count": 7
+  },
+  "reporting_status_values": [
+    "provided",
+    "unknown",
+    "not_collected",
+    "not_applicable"
+  ],
+  "sections": {
+    "clinical_attributes": {
+      "table_number": 1,
+      "title": "Clinical attributes",
+      "attributes": {
+        "pathology_occurrence": {
+          "attribute_name": "Pathology occurrence",
+          "category": "Pathology",
+          "description": "Ternary assessment of whether the eye is healthy, suspected diseased or diseased",
+          "attribute_role": "Filtering of photos of healthy patients",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 2
+        },
+        "disease_entity": {
+          "attribute_name": "Disease entity",
+          "category": "Pathology",
+          "description": "Identification of all known ophthalmological disease entities. Specify the classification/taxonomy used (e.g., ICD-10 or other).",
+          "attribute_role": "Categorization of specific disease entities",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 3
+        },
+        "disease_level": {
+          "attribute_name": "Disease level",
+          "category": "Pathology",
+          "description": "Identification of the severity of all known ophthalmological disease entities along with their patterns on fundus photographs",
+          "attribute_role": "Assessment of the advancement of disease changes",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 4
+        },
+        "level_scale": {
+          "attribute_name": "Level scale",
+          "category": "Scale",
+          "description": "Scale of the level of pathological changes",
+          "attribute_role": "Definition of a grading standard (e.g. ICDR)",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 5
+        },
+        "image_gradeability": {
+          "attribute_name": "Image Gradeability",
+          "category": "Image Quality Control",
+          "description": "Eligibility for quantitative/qualitative assessment",
+          "attribute_role": "Eligibility criterion",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 6
+        },
+        "lateralization": {
+          "attribute_name": "Lateralization",
+          "category": "Eye",
+          "description": "A photo of OS/OD/Unknown",
+          "attribute_role": "Filtering by eye side",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 7
+        },
+        "prior_ocular_treatment_intervention": {
+          "attribute_name": "Prior ocular treatment/intervention",
+          "category": "Eye",
+          "description": "Record of previous ocular treatments or interventions (such as anti-VEGF therapy, laser treatment, or surgery) that may alter normal retinal appearance.",
+          "attribute_role": "Represents a clinical history variable that acts as a confounding factor modifying image features.",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 8
+        },
+        "visit_session_identifier_available_visit_id_time_indexing": {
+          "attribute_name": "Visit/session identifier available (visit_id) / time indexing",
+          "category": "Progression",
+          "description": "Whether images can be linked across visits/sessions for the same subject/eye (visit_id and/or date/time).",
+          "attribute_role": "Enables longitudinal cohorts and correct splitting strategies.",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 9
+        },
+        "lens_status": {
+          "attribute_name": "Lens status",
+          "category": "Lens status",
+          "description": "The anatomical or surgical state of the crystalline lens of the eye. Classified into structured categories: phakic (natural lens), pseudophakic (intraocular lens implant after cataract surgery), or aphakic (absence of lens).",
+          "attribute_role": "Stratification of data to account for lens-induced image artifacts (e.g., reflections from artificial lenses) and to ensure model generalization.",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 10
+        },
+        "refraction_available": {
+          "attribute_name": "Refraction available",
+          "category": "Visual function",
+          "description": "If available, report refraction associated with the image/visit/eye (e.g., sphere/cylinder/axis or spherical equivalent)",
+          "attribute_role": "Supports function prediction and helps interpret image appearance (e.g., myopic changes).",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 11
+        },
+        "visual_acuity_available_va": {
+          "attribute_name": "Visual acuity available (VA)",
+          "category": "Visual function",
+          "description": "If available, report best-corrected visual acuity associated with the image/visit/eye, including the unit/scale (Snellen/logMAR/ETDRS letters)",
+          "attribute_role": "Enables imaging--function analyses and improves dataset characterization.",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 12
+        },
+        "hemorrhages": {
+          "attribute_name": "Hemorrhages",
+          "category": "Biomarkers",
+          "description": "Presence and type of hemorrhages in the retina",
+          "attribute_role": "Detection of vascular symptoms",
+          "attribute_level": "Eye / Image",
+          "level_options": [
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 13
+        },
+        "exudates": {
+          "attribute_name": "Exudates",
+          "category": "Biomarkers",
+          "description": "Presence of hard or soft exudates",
+          "attribute_role": "Detecting signs of blood-retinal barrier damage",
+          "attribute_level": "Eye / Image",
+          "level_options": [
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 14
+        },
+        "biomarkers_scope_clarification": {
+          "attribute_name": "Biomarkers scope clarification",
+          "category": "Biomarkers",
+          "description": "Clarify whether biomarker fields refer strictly to fundus-photography-visible findings, and whether the list is exhaustive or illustrative.",
+          "attribute_role": "Removes ambiguity in the meaning of `biomarkers'.",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 15
+        },
+        "cotton_wool_spots": {
+          "attribute_name": "Cotton-wool spots",
+          "category": "Biomarkers",
+          "description": "Presence of cotton-wool spots (nerve fiber layer infarcts) visible on fundus photography",
+          "attribute_role": "Indicator of ischemia and disease severity",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 16
+        },
+        "neovascularization_nvd_nve": {
+          "attribute_name": "Neovascularization (NVD/NVE)",
+          "category": "Biomarkers",
+          "description": "Presence of neovascularization at the disc (NVD) or elsewhere (NVE)",
+          "attribute_role": "Marker of proliferative disease and activity",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 17
+        },
+        "preretinal_vitreous_hemorrhage": {
+          "attribute_name": "Preretinal / vitreous hemorrhage",
+          "category": "Biomarkers",
+          "description": "Presence of preretinal or vitreous hemorrhage visible on fundus photography",
+          "attribute_role": "Marker of advanced/proliferative disease",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 18
+        },
+        "comorbidities": {
+          "attribute_name": "Comorbidities",
+          "category": "Comorbidities",
+          "description": "Concomitant systemic diseases (e.g., diabetes, hypertension). Prefer a structured controlled vocabulary (e.g., predefined list or ICD codes); optionally include simple severity/chronicity bins (e.g., diabetes duration category).",
+          "attribute_role": "Contextualizing the risk of e.g. retinopathy",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 19
+        },
+        "ocular_comorbidities": {
+          "attribute_name": "Ocular comorbidities",
+          "category": "Comorbidities",
+          "description": "Information on concomitant ocular diseases (other than the primary condition evaluated), which may substantially affect image appearance and AI model performance.",
+          "attribute_role": "Clinical confounder serving as an inclusion-exclusion criterion and risk modifier.",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 20
+        },
+        "axial_length": {
+          "attribute_name": "Axial length",
+          "category": "Ocular characteristics",
+          "description": "Axial length of the corresponding eye in millimeters",
+          "attribute_role": "Supports interpretation of ocular magnification and retinal structure size, including analyses and models using quantitative spatial measurements",
+          "attribute_level": "Patient / eye / image",
+          "level_options": [
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 21
+        }
+      }
+    },
+    "patient_demographics": {
+      "table_number": 2,
+      "title": "Patient demographics",
+      "attributes": {
+        "anonymized_identifier": {
+          "attribute_name": "Anonymized identifier",
+          "category": "Core",
+          "description": "A unique alphanumeric code assigned to the patient",
+          "attribute_role": "Distinguishing patients while maintaining anonymity",
+          "attribute_level": "Patient / image",
+          "level_options": [
+            "patient",
+            "image"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 22
+        },
+        "age": {
+          "attribute_name": "Age",
+          "category": "Core",
+          "description": "Patient's age at the time of examination",
+          "attribute_role": "Analysis of the correlation of pathology with age",
+          "attribute_level": "Patient / image",
+          "level_options": [
+            "patient",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 23
+        },
+        "sex": {
+          "attribute_name": "Sex",
+          "category": "Core",
+          "description": "Patient's biological sex",
+          "attribute_role": "Analysis of demographic trends and risk factors",
+          "attribute_level": "Patient / image",
+          "level_options": [
+            "patient",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 24
+        },
+        "race_ethnicity": {
+          "attribute_name": "Race/ethnicity",
+          "category": "Core",
+          "description": "Patient's ethnicity",
+          "attribute_role": "Analysis of the diversity in a dataset, e.g., the variation of shades on the retina",
+          "attribute_level": "Patient / image",
+          "level_options": [
+            "patient",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 25
+        },
+        "country_region_of_recruitment": {
+          "attribute_name": "Country/region of recruitment",
+          "category": "Core",
+          "description": "Specifies the geographic origin or recruitment location of the study population, which is crucial for evaluating regional representativeness, population diversity, and external generalizability independently of race.",
+          "attribute_role": "Serves as a demographic covariate that acts as an indicator of external validity and a variable for geographic stratification.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 26
+        }
+      }
+    },
+    "image_technical_details": {
+      "table_number": 3,
+      "title": "Image technical details",
+      "attributes": {
+        "size": {
+          "attribute_name": "Size",
+          "category": "Size and dimensions",
+          "description": "Image resolution expressed in pixels (width × height)",
+          "attribute_role": "Determining the spatial dimensions of the images",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 27
+        },
+        "format": {
+          "attribute_name": "Format",
+          "category": "File",
+          "description": "File extension specifying how data is saved (e.g. JPG, PNG)",
+          "attribute_role": "Ensuring software compatibility and data processing methods",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 28
+        },
+        "color_model": {
+          "attribute_name": "Color model",
+          "category": "Color model",
+          "description": "Color representation method (e.g. RGB, grayscale)",
+          "attribute_role": "Defining the color space for analysis",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 29
+        },
+        "preprocessing_history": {
+          "attribute_name": "Preprocessing history",
+          "category": "Image preprocessing",
+          "description": "Records any transformation or enhancement steps applied to the images prior to dataset publication. Includes operations such as normalization, resizing, or vessel enhancement.",
+          "attribute_role": "Specifies prior image modifications to ensure data consistency and reproducibility. Crucial for assessing model input requirements and training compatibility.",
+          "attribute_level": "Dataset / image",
+          "level_options": [
+            "dataset",
+            "image"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 30
+        },
+        "artifacts": {
+          "attribute_name": "Artifacts",
+          "category": "Image quality",
+          "description": "Presence of interfering elements (e.g. reflections, dust, digital labels)",
+          "attribute_role": "Filtering images with low diagnostic utility",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 31
+        },
+        "lighting_balance_degree": {
+          "attribute_name": "Lighting balance degree",
+          "category": "Image quality",
+          "description": "The uniformity of illumination of the target and the background of the fundus of the eye",
+          "attribute_role": "Verification of the correctness of the exposure",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 32
+        },
+        "quality": {
+          "attribute_name": "Quality",
+          "category": "Image quality",
+          "description": "Overall assessment of the readability of anatomical structures",
+          "attribute_role": "Qualification of the photo for further usability process",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 33
+        },
+        "primary_cause_of_ungradability_if_ungradable": {
+          "attribute_name": "Primary cause of ungradability (if ungradable)",
+          "category": "Image quality",
+          "description": "If ungradable, record the main reason category (defocus/blur, under/over-exposure, media opacity, motion, eyelash/eyelid occlusion)",
+          "attribute_role": "Quantifies dataset limitations; supports acquisition improvement and error analysis.",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 34
+        },
+        "optic_disc_visibility_and_clarity": {
+          "attribute_name": "Optic disc visibility and clarity",
+          "category": "Image quality",
+          "description": "Assessment of whether the optic disc is clearly visible and readable. This may differ from the overall quality of the rest of the fundus image (e.g., disc blurred while macula is clear).",
+          "attribute_role": "Ensures suitability for optic-disc-dependent tasks (e.g., glaucoma screening, cup-to-disc estimation).",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 35
+        },
+        "macula_visibility_and_clarity": {
+          "attribute_name": "Macula visibility and clarity",
+          "category": "Image quality",
+          "description": "Assessment of whether the macular region (including the foveal center) is clearly visible and readable. This may differ from the overall quality of the rest of the fundus image (e.g., macula blurred or poorly illuminated while peripheral retina remains interpretable).",
+          "attribute_role": "Ensures suitability for macula-dependent tasks (e.g., AMD grading, DME detection, foveal pathology assessment).",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 36
+        },
+        "optic_disc_margins_visibility_and_clarity": {
+          "attribute_name": "Optic disc margins visibility and clarity",
+          "category": "Image quality",
+          "description": "Assessment of whether the boundaries/margins of the optic disc are clearly demarcated and well-defined.",
+          "attribute_role": "Ensures suitability for tasks identifying disc swelling, neuroretinal rim blurring, or papilledema.",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 37
+        },
+        "cup_to_disc_ratio_visibility_and_clarity": {
+          "attribute_name": "Cup-to-disc ratio visibility and clarity",
+          "category": "Image quality",
+          "description": "Assessment of whether the excavation (optic cup) boundaries are distinctly discernible relative to the disc margin.",
+          "attribute_role": "Ensures suitability for accurate cup-to-disc ratio (CDR) estimation and objective glaucoma evaluation.",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 38
+        },
+        "peripapillary_nerve_fibers_visibility_and_clarity": {
+          "attribute_name": "Peripapillary nerve fibers visibility and clarity",
+          "category": "Image quality",
+          "description": "Assessment of whether the retinal nerve fiber layer (RNFL) striations in the peripapillary region are visible and readable.",
+          "attribute_role": "Supports machine learning tasks focusing on early glaucoma detection or localized nerve fiber layer defects.",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 39
+        },
+        "compression_algorithm": {
+          "attribute_name": "Compression algorithm",
+          "category": "File",
+          "description": "Codec used to store the image (e.g., JPEG/ PNG/ JPEG2000/ LZW/ DICOM transfer syntax).",
+          "attribute_role": "Ensures reproducibility and comparability across datasets.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 40
+        },
+        "lossy_vs_lossless_indicator": {
+          "attribute_name": "Lossy vs Lossless indicator",
+          "category": "File",
+          "description": "Specify whether compression is lossy or lossless. If applicable, include key parameters (e.g., JPEG quality factor, chroma subsampling).",
+          "attribute_role": "Clarifies artifact risk and ML generalization limitations.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 41
+        }
+      }
+    },
+    "image_acquisition": {
+      "table_number": 4,
+      "title": "Image acquisition",
+      "attributes": {
+        "mydriasis": {
+          "attribute_name": "Mydriasis",
+          "category": "Mydriasis",
+          "description": "Information about pharmacological pupil dilation before imaging",
+          "attribute_role": "Defining the conditions for taking a photo",
+          "attribute_level": "Dataset / eye / image",
+          "level_options": [
+            "dataset",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 42
+        },
+        "centering_standard": {
+          "attribute_name": "Centering standard",
+          "category": "Centering standard",
+          "description": "An anatomical point constituting the center of the frame (e.g. macula, nerve head)",
+          "attribute_role": "Standardization of anatomical view",
+          "attribute_level": "Dataset / image",
+          "level_options": [
+            "dataset",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 43
+        },
+        "field_of_view": {
+          "attribute_name": "Field of view",
+          "category": "Field of view",
+          "description": "The camera's viewing angle encompassing the retinal area (e.g., 45 degrees)",
+          "attribute_role": "Determining the extent of the visible fundus area",
+          "attribute_level": "Dataset / image",
+          "level_options": [
+            "dataset",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 44
+        },
+        "number_of_fields_per_eye_field_set": {
+          "attribute_name": "Number of fields per eye / field set",
+          "category": "Field protocol",
+          "description": "Number of fundus fields per eye (single vs multi-field) and field definition (macula-centered, disc-centered; 2-field; 7-field, etc.). If mixed protocols exist, report proportions.",
+          "attribute_role": "Determines retinal coverage",
+          "attribute_level": "Dataset / image",
+          "level_options": [
+            "dataset",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 45
+        },
+        "camera_model": {
+          "attribute_name": "Camera model",
+          "category": "Hardware",
+          "description": "Name and model of the device used to take the photo",
+          "attribute_role": "Identification of the hardware specificity of the data source",
+          "attribute_level": "Dataset / image",
+          "level_options": [
+            "dataset",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 46
+        },
+        "camera_type": {
+          "attribute_name": "Camera type",
+          "category": "Hardware",
+          "description": "Type of imaging technology (e.g., stationary, portable, smartphone)",
+          "attribute_role": "Categorization of acquisition modalities",
+          "attribute_level": "Dataset / image",
+          "level_options": [
+            "dataset",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 47
+        },
+        "fundus_mode_filter_used_camera_setting": {
+          "attribute_name": "Fundus mode / filter used (camera setting)",
+          "category": "Imaging mode / filter",
+          "description": "Acquisition mode as recorded by the device (e.g., color/white-light, red-free/green filter).",
+          "attribute_role": "Image appearance and visibility of features vary by mode",
+          "attribute_level": "Image",
+          "level_options": [
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 48
+        }
+      }
+    },
+    "annotation": {
+      "table_number": 5,
+      "title": "Annotation",
+      "attributes": {
+        "annotation_type": {
+          "attribute_name": "Annotation type",
+          "category": "Annotation type",
+          "description": "The form of annotation (e.g., image-/eye-level nominal or ordinal labels; lesion-level localization such as points/boxes; pixel-level segmentation masks).",
+          "attribute_role": "Determining the type of final task in the context of machine learning",
+          "attribute_level": "Dataset / image",
+          "level_options": [
+            "dataset",
+            "image"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 49
+        },
+        "segmentation_target_s_if_segmentation_is_provided": {
+          "attribute_name": "Segmentation target(s) (if segmentation is provided)",
+          "category": "Output format",
+          "description": "If segmentation masks are provided, specify the target structure(s) (e.g., vessels, optic disc/cup, hemorrhages/exudates/lesions) and whether masks are binary or multi-class.",
+          "attribute_role": "Makes segmentation datasets interpretable and reusable.",
+          "attribute_level": "Dataset / image",
+          "level_options": [
+            "dataset",
+            "image"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 50
+        },
+        "label_scale_type_if_labels_are_provided": {
+          "attribute_name": "Label scale type (if labels are provided)",
+          "category": "Output format",
+          "description": "If labels are provided, specify whether they are nominal (categories) or ordinal (severity scale), and name the scale/taxonomy used.",
+          "attribute_role": "Removes ambiguity in ``classification'' labels; improves comparability.",
+          "attribute_level": "Dataset / image",
+          "level_options": [
+            "dataset",
+            "image"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 51
+        },
+        "reference_standard_source": {
+          "attribute_name": "Reference standard source",
+          "category": "Labels / reference standard",
+          "description": "Information on whether the diagnosis/ground truth was established using fundus photography alone, multimodal imaging, clinical examination, medical records, or a composite reference standard.",
+          "attribute_role": "Provides data provenance and annotation methodology to indicate methodological quality.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 52
+        },
+        "clinical_label_imbalance": {
+          "attribute_name": "Clinical label imbalance",
+          "category": "Labels",
+          "description": "Specifies the distribution of diagnostic categories and disease severity grades across the dataset. Highlights disparities between healthy eyes and pathological conditions.",
+          "attribute_role": "Highlights diagnostic distribution skew across patient cohorts. Essential for assessing clinical representativeness and model fairness.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 53
+        },
+        "consensus_method": {
+          "attribute_name": "Consensus method",
+          "category": "Ground truth",
+          "description": "Method used to resolve disagreements between graders, such as adjudication or voting. Report “not applicable” when only one grader was involved, and explicitly state when disagreements were left unresolved.",
+          "attribute_role": "Unifying the ``gold standard'' (ground truth)",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 54
+        },
+        "number_of_experts_describing_photos": {
+          "attribute_name": "Number of experts describing photos",
+          "category": "Ground truth",
+          "description": "Number of specialists involved in annotating one photo",
+          "attribute_role": "Determining the statistical strength of annotations",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 55
+        },
+        "experience_of_experts_describing_photos": {
+          "attribute_name": "Experience of experts describing photos",
+          "category": "Ground truth",
+          "description": "The qualification level or years of experience of the persons describing",
+          "attribute_role": "Expert credibility assessment",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 56
+        },
+        "agreement": {
+          "attribute_name": "Agreement",
+          "category": "Ground truth",
+          "description": "Agreement between graders. For segmentation datasets, explicitly report inter-annotator segmentation agreement (e.g., Dice or IoU between masks from different clinicians).",
+          "attribute_role": "Measuring the consistency of assessments between experts",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 57
+        },
+        "grading_protocol_document_rules": {
+          "attribute_name": "Grading protocol document (rules)",
+          "category": "Labels / reference standard",
+          "description": "Provide or cite the grading rules applied on fundus photographs (lesion definitions, severity decision rules, criteria for ``referable disease'')",
+          "attribute_role": "Reduces ambiguity and hidden label noise; enables replication.",
+          "attribute_level": "Dataset / patient / eye / image",
+          "level_options": [
+            "dataset",
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 58
+        },
+        "label_intent_diagnostic_referable_screening": {
+          "attribute_name": "Label intent (diagnostic / referable / screening)",
+          "category": "Labels / reference standard",
+          "description": "Indicate the primary intent of each label using a controlled vocabulary.",
+          "attribute_role": "Clarifies clinical meaning and actionability of labels",
+          "attribute_level": "Dataset / patient / eye / image",
+          "level_options": [
+            "dataset",
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 59
+        },
+        "annotation_method": {
+          "attribute_name": "Annotation method",
+          "category": "Annotation method",
+          "description": "Tools and process used to create descriptions",
+          "attribute_role": "Determining confidence in annotations",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 60
+        }
+      }
+    },
+    "dataset_level_descriptors": {
+      "table_number": 6,
+      "title": "Dataset-level descriptors",
+      "attributes": {
+        "total_dataset_size": {
+          "attribute_name": "Total dataset size",
+          "category": "Scale",
+          "description": "Indicates the total volume of the dataset in terms of image count and storage capacity. Helps determine storage and processing requirements.",
+          "attribute_role": "Defines overall dataset magnitude for resource allocation. Crucial for hardware planning and download management.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 61
+        },
+        "dataset_version_release_date": {
+          "attribute_name": "Dataset version & release date",
+          "category": "Versioning",
+          "description": "Version identifier and release date; summarize major changes since previous release (e.g., added data, revised labels, QC updates).",
+          "attribute_role": "Enables reproducibility and fair comparisons across studies.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 62
+        },
+        "recommended_use_known_limitations_failure_modes": {
+          "attribute_name": "Recommended use, known limitations, failure modes",
+          "category": "Intended use",
+          "description": "Briefly state intended tasks/populations/settings and clear limitations (e.g., not validated for non-mydriatic images, pediatric eyes, specific devices, etc.).",
+          "attribute_role": "Prevents misuse and improves interpretability of contextualized reported performance.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 63
+        },
+        "data_provenance": {
+          "attribute_name": "Data provenance",
+          "category": "Data provenance",
+          "description": "Recruitment setting (e.g. retina clinic), sampling strategy, inclusion/exclusion criteria, number of sites (e.g. hospitals)",
+          "attribute_role": "Prevents ``mystery prevalence''",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 64
+        },
+        "class_distribution_per_category": {
+          "attribute_name": "Class distribution per category",
+          "category": "Distribution",
+          "description": "For multiclass datasets, report counts or percentages per class (and per split if available).",
+          "attribute_role": "Reveals imbalance and potential training bias.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 65
+        },
+        "split_unit": {
+          "attribute_name": "Split unit",
+          "category": "Dataset design",
+          "description": "Specifies the structural level at which the dataset was partitioned into training, validation, and test sets (e.g., patient-level, eye-level, or image-level) to enable the assessment of potential data leakage between subsets.",
+          "attribute_role": "Indicates methodological quality while ensuring data integrity and assessing data leakage.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 66
+        },
+        "dataset_collection_period": {
+          "attribute_name": "Dataset collection period",
+          "category": "Dataset characteristics",
+          "description": "Indicates the timeframe during which data were collected, highlighting potential temporal shifts caused by evolving camera hardware, imaging software, or acquisition protocols over time.",
+          "attribute_role": "Captures temporal metadata as a technical covariate to identify dataset shifts.",
+          "attribute_level": "Dataset / patient / eye / image",
+          "level_options": [
+            "dataset",
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Recommended",
+          "source_csv_row": 67
+        },
+        "geographic_origin": {
+          "attribute_name": "Geographic origin",
+          "category": "Dataset characteristics",
+          "description": "Defines the spatial or geographical provenance (e.g., city, state, country, or global region) where the imaging data were collected, serving to evaluate regional representativeness and potential geographic bias.",
+          "attribute_role": "Provides spatial metadata as a demographic covariate to evaluate external generalizability.",
+          "attribute_level": "Dataset / patient / eye / image",
+          "level_options": [
+            "dataset",
+            "patient",
+            "eye",
+            "image"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 68
+        },
+        "relationships_to_other_datasets": {
+          "attribute_name": "Relationships to other datasets",
+          "category": "Dataset relationships",
+          "description": "Identifies shared images, overlapping participants, derived subsets, or alternative releases. Notes if data overlap is unknown.",
+          "attribute_role": "Tracks cross-dataset lineage and version connections. Essential for preventing data leakage during evaluation.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 69
+        }
+      }
+    },
+    "governance": {
+      "table_number": 7,
+      "title": "Governance",
+      "attributes": {
+        "license": {
+          "attribute_name": "License",
+          "category": "Licence",
+          "description": "Legal license governing the use, redistribution, modification, and commercial application of the dataset. Specify the exact license name and version (e.g., CC BY 4.0, CC BY-NC 4.0, CC0, custom academic license), including any additional usage restrictions or data use agreements (DUA).",
+          "attribute_role": "Defines legal reusability, compliance requirements, and redistribution constraints; determines whether the dataset can be used for research, commercial development, benchmarking, or model training.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 70
+        },
+        "ethics_approval_reference": {
+          "attribute_name": "Ethics Approval Reference",
+          "category": "Governance",
+          "description": "Provides the IRB or ethics committee approval reference. Documents compliance with institutional and regulatory standards.",
+          "attribute_role": "Validates study compliance and ethical oversight. Essential for legal and publication standards.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 71
+        },
+        "access_method": {
+          "attribute_name": "Access method",
+          "category": "Access",
+          "description": "Specifies the technical delivery method for obtaining the dataset, such as direct download URLs, request forms, or data use agreements. Outlines the practical retrieval pathway.",
+          "attribute_role": "Guides users on how to acquire the data files. Essential for workflow planning and obtaining technical access.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 72
+        },
+        "access_conditions": {
+          "attribute_name": "Access conditions",
+          "category": "Access",
+          "description": "Specifies whether the dataset is freely available or restricted. Details any usage constraints like re-identification bans.",
+          "attribute_role": "Defines data availability and licensing rules. Determines practical reusability and compliance.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Essential",
+          "source_csv_row": 73
+        },
+        "de_identification_method": {
+          "attribute_name": "De-Identification method",
+          "category": "De-Identification method",
+          "description": "What was removed (EXIF/DICOM tags, burned-in overlays), how IDs are generated/hashed, and whether images were visually inspected for PHI.",
+          "attribute_role": "Documents the privacy-preserving measures applied to the dataset (removal of identifiers and PHI), enabling assessment of re-identification risk, regulatory compliance, and suitability for sharing and downstream reuse.",
+          "attribute_level": "Dataset",
+          "level_options": [
+            "dataset"
+          ],
+          "priority_level": "Optional",
+          "source_csv_row": 74
+        }
+      }
+    }
+  }
+}
